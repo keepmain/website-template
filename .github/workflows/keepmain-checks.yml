@@ -1,4 +1,4 @@
-# Keepmain's checks. Keepmain wrote this file; it runs your tests and builds your site in your own GitHub Actions.
+# Keepmain's checks. Keepmain wrote this file. It runs your tests and builds your site in your own GitHub Actions.
 # It can only read your code and has no access to any secret.
 name: Keepmain checks
 on:
